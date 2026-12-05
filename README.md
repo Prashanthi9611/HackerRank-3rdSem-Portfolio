@@ -35,7 +35,8 @@ Each problem has a separate folder containing its source code. The screenshots f
 
 ## HackerRank Badge
 
-![HackerRank Badge]!(screenshots:badge-1.png)
+![HackerRank Badge](screenshots/hackerrank-badge.png)
+
 ## Reflection
 
 This activity helped me improve my understanding of algorithmic problem-solving and the importance of writing efficient code. I practiced working with arrays, matrices, strings, vectors, and hash maps. I also learned to analyze time and space complexity and organize my solutions in a professional GitHub repository.
