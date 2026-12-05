@@ -9,6 +9,10 @@ This repository contains my solutions to the five mandatory HackerRank algorithm
 [Visit my HackerRank Profile]
 https://www.hackerrank.com/profile/230prashanthi
 
+## Activity 8 Report
+
+[View Activity 8 Report (PDF)](report/Activity-8-Report.pdf)
+
 ## Problems Solved
 
 | No. | Problem | Topic | Time Complexity | Space Complexity | Status |
