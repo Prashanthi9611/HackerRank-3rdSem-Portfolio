@@ -1,3 +1,4 @@
+
 # HackerRank Algorithmic Problem-Solving
 
 ## Activity 8 – Portfolio Integration
@@ -38,3 +39,5 @@ Each problem has a separate folder containing its source code. The screenshots f
 ## Reflection
 
 This activity helped me improve my understanding of algorithmic problem-solving and the importance of writing efficient code. I practiced working with arrays, matrices, strings, vectors, and hash maps. I also learned to analyze time and space complexity and organize my solutions in a professional GitHub repository.
+
+# HackerRank-3rdSem-Portfolio
